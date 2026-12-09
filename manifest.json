@@ -1,0 +1,11 @@
+{
+  "display_name": "玻璃收纳盒 (Glass Storage Box)",
+  "loading_order": 0,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "anian66",
+  "version": "2.2.5",
+  "homePage": "https://github.com/anian66/glass-storage-box",
+  "auto_update": true
+}
